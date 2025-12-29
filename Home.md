@@ -29,4 +29,9 @@ interval:
 * GPIO17 - RST
 * GPIO21 - DIO0
 
-Предполагаю, что годиться любой контроллер для [esphome](https://esphome.io/components/#supported-microcontrollers) и любой модуль LoRa на 433МГц. Можно и не LoRa... СС1101 тоже пойдет. Конфиг для СС1101 выложу позже.
+Предполагаю, что годиться [любой контроллер для ESPHome](https://esphome.io/components/#supported-microcontrollers) и любой модуль LoRa на 433МГц. Можно и не LoRa... СС1101 тоже пойдет. Конфиг для СС1101 выложу позже.
+
+## Software
+
+Нужен [ESPHome](https://esphome.io/guides/installing_esphome/)
+Конфиг тестировался с ESPHome 2025.12.2
