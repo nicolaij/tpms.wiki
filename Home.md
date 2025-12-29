@@ -18,7 +18,8 @@ interval:
 * Чтобы узнать ID датчиков необходимо подключиться к точке доступа TPMS/12345678, в браузере открыть 192.168.4.1 и спустить колеса. Если в логах не появились данные - то что-то не работает или датчики не той системы. Теперь придется накачать колеса.
 
 ## Hardware
-Конфиг создан для ESP32 S2 Mini и Ra-02. 
+### 1. Custom  
+[Конфиг](https://github.com/nicolaij/tpms/blob/main/tpms_lora.yaml) создан для ESP32 S2 Mini и Ra-02. 
 
 <img width="402" height="329" alt="изображение" src="https://github.com/user-attachments/assets/2c198790-8e65-4fb3-b71c-cc33089f587c" /> 
 
