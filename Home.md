@@ -4,7 +4,7 @@
 Стенд ;) : 
 <img width="795" height="604" alt="фото стэнда" src="https://github.com/user-attachments/assets/4eec486f-46b5-4fa7-8de9-0f0a6458a675" />
 
-Спасибо тем кто придумал технологии: SDR, FSK, Deviation, Preamble, Sync bits, Manchester, CRC8 и крутые программы: [rtl-sdr](https://github.com/osmocom/rtl-sdr), [rtl_433](https://github.com/merbanan/rtl_433), [urh](https://github.com/jopohl/urh)  
+Спасибо тем кто придумал технологии: SDR, FSK, Deviation, Preamble, Sync bits, Manchester, CRC8 и крутые программы: [rtl-sdr](https://github.com/osmocom/rtl-sdr), [rtl_433](https://github.com/merbanan/rtl_433), [urh](https://github.com/jopohl/urh), https://triq.net/bitbench
 
 Итого: 
 * Если у Вас стоят колеса с другими датчиками, то этот проект позволяет ловить данные от датчиков и ретранслировать их показания с необходимыми ID для отображения на панели приборов.
