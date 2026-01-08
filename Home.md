@@ -34,7 +34,6 @@ interval:
 
 ### 2. Custom CC1101
 [Конфиг](https://github.com/nicolaij/tpms/blob/main/tpms_cc1101.yaml) создан для ESP32-C3 и модуля E07-M11010
-![1767902495129](https://github.com/user-attachments/assets/5f05bdad-994b-409c-a61c-4bbf3dfe8472)
 ![1767902495121](https://github.com/user-attachments/assets/8c4bd989-fe88-4d56-a416-d26217f5e947)
 * GPIO7 - GDO0
 * GPIO0 - CSN
