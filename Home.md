@@ -18,7 +18,7 @@ interval:
 * Чтобы узнать ID датчиков необходимо подключиться к точке доступа TPMS/12345678, в браузере открыть 192.168.4.1 и спустить колеса. Если в логах не появились данные - то что-то не работает или датчики не той системы. Теперь придется накачать колеса.
 
 ## Hardware
-### 1. Custom  
+### 1. Custom Lora 
 [Конфиг](https://github.com/nicolaij/tpms/blob/main/tpms_lora.yaml) создан для ESP32 S2 Mini и Ra-02. 
 
 <img width="402" height="329" alt="изображение" src="https://github.com/user-attachments/assets/2c198790-8e65-4fb3-b71c-cc33089f587c" /> 
@@ -31,6 +31,16 @@ interval:
 * GPIO21 - DIO0
 
 Предполагаю, что годиться [любой контроллер для ESPHome](https://esphome.io/components/#supported-microcontrollers) и любой модуль LoRa на 433МГц. Можно и не LoRa... СС1101 тоже пойдет. Конфиг для СС1101 выложу позже.
+
+### 2. Custom CC1101
+[Конфиг](https://github.com/nicolaij/tpms/blob/main/tpms_cc1101.yaml) создан для ESP32-C3 и модуля E07-M11010
+![1767902495129](https://github.com/user-attachments/assets/5f05bdad-994b-409c-a61c-4bbf3dfe8472)
+![1767902495121](https://github.com/user-attachments/assets/8c4bd989-fe88-4d56-a416-d26217f5e947)
+* GPIO7 - GDO0
+* GPIO0 - CSN
+* GPIO6 - SCK
+* GPIO1 - MOSI
+* GPIO5 - MISO
 
 ## Software
 
