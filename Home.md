@@ -17,9 +17,9 @@
 
 **Sensor tire** - это ID датчика, который реально установлен в шине. Если ID не указан, то **Sensor pressure** и **Sensor temperature** будут передаваться каждые 5 мин., если указан, то данные с **Sensor tire** будут ретранслироваться под ID **Sensor car**.
 
-<img width="600" height="51" alt="Снимок экрана от 2026-01-11 21-28-18" src="https://github.com/user-attachments/assets/e309f60d-ee68-4c4c-baf6-c0c42de050f7" />
-
 Чтобы узнать ID датчиков можно спустить шину. Датчики начнут активно передавать информацию. Если в логах не появились данные - то что-то не работает, или датчики не той системы.
+
+<img width="600" src="https://github.com/user-attachments/assets/e309f60d-ee68-4c4c-baf6-c0c42de050f7" />
 
 ![1111768149593683](https://github.com/user-attachments/assets/9093ae74-4959-467a-b4f2-1ba18381c583)
 
