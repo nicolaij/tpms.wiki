@@ -2,7 +2,8 @@
 
 Дело было вечером, делать было нечего... Хотя неправда. Это было долго, занимательно, но в итоге я разобрал радио-протокол TPMS Geely Coolray (SX11). 
 Стенд ;) : 
-<img width="795" height="604" alt="фото стэнда" src="https://github.com/user-attachments/assets/4eec486f-46b5-4fa7-8de9-0f0a6458a675" />
+
+<img width="795" height="604" alt="530641604-4eec486f-46b5-4fa7-8de9-0f0a6458a675" src="https://github.com/user-attachments/assets/7a588ef5-95fa-4a4c-9863-cf52671c62b8" />
 
 Спасибо тем кто придумал технологии: SDR, FSK, Deviation, Preamble, Sync bits, Manchester, CRC8 и крутые программы: [rtl-sdr](https://github.com/osmocom/rtl-sdr), [rtl_433](https://github.com/merbanan/rtl_433), [urh](https://github.com/jopohl/urh), [bitbench](https://triq.net/bitbench).
 
