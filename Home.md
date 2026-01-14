@@ -19,7 +19,7 @@
 
 Чтобы узнать ID датчиков можно спустить шину. Датчики начнут активно передавать информацию. Если в логах не появились данные - то что-то не работает, или датчики не той системы.
 
-<img width="600" src="https://github.com/user-attachments/assets/e309f60d-ee68-4c4c-baf6-c0c42de050f7" />
+![1111111111768411835352](https://github.com/user-attachments/assets/28017387-832d-472a-b993-7966f96bd917)
 
 ![1111768149593683](https://github.com/user-attachments/assets/9093ae74-4959-467a-b4f2-1ba18381c583)
 
